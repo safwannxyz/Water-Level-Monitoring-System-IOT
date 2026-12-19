@@ -17,7 +17,7 @@ A real-time water level monitoring project developed during my internship at **M
 
 ## 📸 Media
 
-- Photos and demo video are available in the repository’s `media` folder.
+- Photos and the demo video are in the repository root.
 
 ## 📍 Internship Details
 
